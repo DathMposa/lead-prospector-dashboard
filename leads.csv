@@ -1,0 +1,101 @@
+id,business_name,industry,country,city,website,website_status,phone,email,address,notes,source
+1,TPS Builders Ltd,Construction,United Kingdom,"Oundle, East Northamptonshire",,No website detected,,,"Bulwick Barns, Main Street, Bulwick, NN17 3DY",Small friendly building team. Good prospect for website development.,UK Small Business Directory
+2,Checkaroof,Construction,United Kingdom,"Darlington, County Durham",,No website detected,,,"6 Buckton's Yard, DL3 7QL",Roofing services with years of experience. Needs digital presence.,UK Small Business Directory
+3,Gold Contracts Ltd,Construction,United Kingdom,"Abbots Langley, Hertfordshire",,No website detected,,,"53 High Street, WD5 0AA","Professional groundworks, demolition contractor. Website opportunity.",UK Small Business Directory
+4,GRAEME J. PORTER Windows & Doors,Construction,United Kingdom,"Longfield, Kent",,No website detected,,,"26 Station Road, DA3 7QD",Double glazing installer. Home improvement business needs website.,UK Small Business Directory
+5,Terraform Driveways,Construction,United Kingdom,Darlington,,No website detected,,,,"Driveways, patios, pathways installation. Good website prospect.",UK Small Business Directory
+6,Perfectly Rendered,Construction,United Kingdom,"Clifton, York",,No website detected,,,,House rendering services. Needs professional website.,UK Small Business Directory
+7,clearrend ltd,Construction,United Kingdom,"Islington, London",,No website detected,,,"29 Warden Avenue, Essex, Romford, RM5 2SP",External wall insulation and rendering service.,UK Small Business Directory
+8,Lane & Peach Orangery Specialists,Construction,United Kingdom,Gosport,,No website detected,,,,Orangery and conservatory specialists. Double glazing installer.,UK Small Business Directory
+9,Tradeline Windows,Construction,United Kingdom,Poole,,No website detected,,,,Double glazing installation. Website needed.,UK Small Business Directory
+10,Northside Automotive,Auto Repair,United States,"Johnson City, NY",nsautorepair.com,Has basic website - needs upgrade,(607) 729-7077,,"721 Harry L Drive, Johnson City, NY 13790-1117",Auto repair shop. May need website modernization.,ASA Member Directory
+11,Larry's Volvo Repair & Service,Auto Repair,United States,"Seattle, WA",,No website detected,(206) 722-4070,,"6301 Beacon Avenue South, Seattle, WA 98108-3614",Specialized Volvo repair. Needs professional website.,ASA Member Directory
+12,Oakland Auto,Auto Repair,United States,"Elkhart, IN",,No website detected,(574) 389-0009,,"1819 W Lusher Ave, Elkhart, IN 46517",Auto repair shop. Website opportunity.,ASA Member Directory
+13,RAYAUTO LLC,Auto Repair,United States,"Las Vegas, NV",rayautomotiveservices.com,Has website - needs review,(702) 882-9618,,"5087 S Arville, Ste #J, Las Vegas, NV 89118",Auto services. Website may need modernization.,ASA Member Directory
+14,Westside Car Care,Auto Repair,United States,"Yakima, WA",westsidemufflers.com,Has website - needs review,(509) 457-1688,,"1019 South 26th Avenue, Yakima, WA 98902-4128",Muffler and car care services.,ASA Member Directory
+15,Mechanic Masters,Auto Repair,United States,"Paris, KY",,No website detected,(859) 987-2407,,"40 West 20th Street, Paris, KY 40361-1141",Auto mechanic shop. Needs professional website.,ASA Member Directory
+16,Wood's Service Center,Auto Repair,United States,"Elizabeth City, NC",,No website detected,(252) 335-0358,,"1231 U.S. 17, Elizabeth City, NC 27909-7632",Service center. Website opportunity.,ASA Member Directory
+17,Next Auto Care,Auto Repair,United States,"Highlands Ranch, CO",nextautocare.com,Has website - needs review,(303) 771-6398,,"8438 South Colorado Boulevard, Highlands Ranch, CO 80126-3957",Auto care services.,ASA Member Directory
+18,Blue Sky Guttering Ltd,Cleaning Services,United Kingdom,Watford,,No website detected,+44 20 8581 1636,,"The Wenta Business Centre Colne Way, 276b, Watford WD24 7ND",Gutter cleaning and repairs. Good website prospect.,BizDirUK
+19,Blast Contractors Ltd,Cleaning Services,United Kingdom,Leeds,,No website detected,0113 391 0227,,"Rawdon, Leeds LS19 6JT",Family run blast cleaning contractors. Website opportunity.,BizDirUK
+20,Carpet Cleaning Machine Repairs London,Cleaning Services,United Kingdom,London,,No website detected,07872 175 990,,"8 Barton Close, Hendon, London NW4 4QD",Carpet cleaning machine repairs. Niche business needs website.,BizDirUK
+21,K. Burrett Cleaning Services Ltd,Cleaning Services,United Kingdom,"Benfleet, Essex",,No website detected,01268 759 222,,"Church Road Benfleet, Essex","Cleaning services covering Essex, Kent, London, Surrey.",BizDirUK
+22,Edwards Commercial Cleaning Services Ltd,Cleaning Services,United Kingdom,Newcastle upon Tyne,,No website detected,,,"108 Moorside North, Newcastle upon Tyne NE4 9DX",Commercial cleaning service. Professional website needed.,BizDirUK
+23,Syner-G Marketing & Events,Event Planning,South Africa,Gauteng,,Directory listing only,,,,Event planning company. Website development opportunity.,EventFocus SA
+24,CKW Lifestyle Events,Event Planning,South Africa,Gauteng,,Directory listing only,,,,Lifestyle events planning. Needs professional website.,EventFocus SA
+25,Sasisa Marketing,Event Planning,South Africa,Gauteng,,Directory listing only,,,,Marketing and events company. Website opportunity.,EventFocus SA
+26,Dupont Soundz,Entertainment,South Africa,Mpumalanga,,Directory listing only,,,,DJ services. Needs booking website.,EventFocus SA
+27,We DJ,Entertainment,South Africa,KwaZulu-Natal,,Directory listing only,,,,DJ services. Website for bookings needed.,EventFocus SA
+28,StormPromotions,Entertainment,South Africa,KwaZulu-Natal,,Directory listing only,,,,DJ and promotions. Digital presence needed.,EventFocus SA
+29,Retha Ferguson Photography,Photography,South Africa,Western Cape,,Directory listing only,,,,Photographer. Portfolio website needed.,EventFocus SA
+30,JWpictures,Photography,South Africa,Western Cape,,Directory listing only,,,,Photography services. Portfolio website opportunity.,EventFocus SA
+31,Claire Mitchell Photography,Photography,South Africa,Gauteng,,Directory listing only,,,,Photography business. Needs professional portfolio site.,EventFocus SA
+32,Linia Loedolff Photography,Photography,South Africa,Western Cape,,Directory listing only,,,,Photography services. Website for portfolio.,EventFocus SA
+33,Jo-Ann Small Photography,Photography,South Africa,South Africa,,Directory listing only,,,,Photography. Portfolio website needed.,EventFocus SA
+34,Horizen Gym,Fitness,South Africa,Cape Town,,Directory listing only,,,,Gym. Needs membership website.,SA Personal Trainer Directory
+35,Burpees and Carrots PT,Fitness,South Africa,Cape Town,,Directory listing only,,,,Personal training. Booking website needed.,SA Personal Trainer Directory
+36,Hard Punch Boxing Gym,Fitness,South Africa,Cape Town,,Directory listing only,,,,Boxing gym and fitness training. Website opportunity.,SA Personal Trainer Directory
+37,First Principles Gym,Fitness,South Africa,Cape Town,,Directory listing only,,,,Fitness gym. Membership website needed.,SA Personal Trainer Directory
+38,Home of Champions Boxing Gym,Fitness,South Africa,Cape Town,,Directory listing only,,,,Boxing gym with personal training. Website opportunity.,SA Personal Trainer Directory
+39,BUC Fitness Club,Fitness,South Africa,Cape Town,,Directory listing only,,,,Fitness club. Membership and class booking site needed.,SA Personal Trainer Directory
+40,Bespoke Body,Fitness,South Africa,Cape Town,,Directory listing only,,,,Personal training. Booking website opportunity.,SA Personal Trainer Directory
+41,360 SPECIALIZED TRAINING,Fitness,South Africa,"Salt River, Cape Town",,Directory listing only,,,,Specialized personal training. Website needed.,SA Personal Trainer Directory
+42,Sankofa Fitness,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness training. Booking website opportunity.,SA Personal Trainer Directory
+43,KW Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training services. Website needed.,SA Personal Trainer Directory
+44,Fitness Connect Live,Fitness,South Africa,South Africa,,Directory listing only,,,,Online fitness services. Website platform opportunity.,SA Personal Trainer Directory
+45,Foundation Fitness,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness training. Professional website needed.,SA Personal Trainer Directory
+46,Ken Fitness Coach & Massage Therapist,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness and massage services. Booking website needed.,SA Personal Trainer Directory
+47,X BODY FITNESS & HOT YOGA,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness and yoga studio. Class booking website needed.,SA Personal Trainer Directory
+48,Accelerated Fitness,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training. Website opportunity.,SA Personal Trainer Directory
+49,TWO CEEZ FITNESS Private Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Private training services. Booking website needed.,SA Personal Trainer Directory
+50,BBodies Personal Training Studio,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training studio. Professional website opportunity.,SA Personal Trainer Directory
+51,LIAM's Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training. Booking website needed.,SA Personal Trainer Directory
+52,Toms Raw Fitness,Fitness,South Africa,South Africa,,Directory listing only,,,,Raw fitness training. Website opportunity.,SA Personal Trainer Directory
+53,Elite One Hundred - Functional Gyms,Fitness,South Africa,South Africa,,Directory listing only,,,,Functional gym. Membership website needed.,SA Personal Trainer Directory
+54,Metamorphasize Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Transformation focused training. Website opportunity.,SA Personal Trainer Directory
+55,Movéo Fitness,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness training. Professional website needed.,SA Personal Trainer Directory
+56,Dream Physiques Nutrition and Coaching,Fitness,South Africa,South Africa,,Directory listing only,,,,Nutrition and body transformation coaching. Website opportunity.,SA Personal Trainer Directory
+57,Chelsea's Fitness Studio,Fitness,South Africa,South Africa,,Directory listing only,,,,Fitness studio. Booking website needed.,SA Personal Trainer Directory
+58,Elite Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training services. Website opportunity.,SA Personal Trainer Directory
+59,CuztomFit Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Customized fitness training. Booking website needed.,SA Personal Trainer Directory
+60,ForeverStrong Transformation Studio,Fitness,South Africa,South Africa,,Directory listing only,,,,Transformation studio. Professional website opportunity.,SA Personal Trainer Directory
+61,Gavin Bruce Personal Training,Fitness,South Africa,South Africa,,Directory listing only,,,,Personal training. Website and booking system needed.,SA Personal Trainer Directory
+62,Oxygen Functional Fitness,Fitness,South Africa,Cape Town,,Directory listing only,,,,Functional fitness gym. Website opportunity.,SA Personal Trainer Directory
+63,Bodies by Grant,Fitness,South Africa,Cape Town,,Directory listing only,,,,Personal training. Booking website needed.,SA Personal Trainer Directory
+64,Hound Fitness,Fitness,South Africa,Cape Town,,Directory listing only,,,,Fitness training. Professional website opportunity.,SA Personal Trainer Directory
+65,TCFIT,Fitness,South Africa,Cape Town,,Directory listing only,,,,Fitness training. Website needed.,SA Personal Trainer Directory
+66,BELLEFIT FITNESS,Fitness,South Africa,Cape Town,,Directory listing only,,,,Fitness training. Website opportunity.,SA Personal Trainer Directory
+67,Progressive Edge Performance,Fitness,South Africa,Cape Town,,Directory listing only,,,,Performance training. Professional website needed.,SA Personal Trainer Directory
+68,FMG Consulting Limited,Consulting,United Kingdom,"Congleton, Chester",,No website detected,,,"Bank House, Market Square, CW12 1ET",Local government consulting firm. Website opportunity.,UK Small Business Directory
+69,Systep Consulting Ltd.,Consulting,United Kingdom,Bristol,systep.co.uk,Has website - needs review,,,"17-18 Berkeley Square, BS8 1HB",Salesforce Consulting partner. Website modernization opportunity.,UK Small Business Directory
+70,Jigsaw Independent Mortgage Specialists Ltd,Real Estate/Finance,United Kingdom,Coventry,,No website detected,,,"104–106 Moseley Avenue, Coundon, CV6 1HQ",Independent mortgage specialists. Professional website needed.,UK Small Business Directory
+71,North Kent Chartered Accountants,Accounting,United Kingdom,"Gravesend, Kent",nkca.co.uk,Has website - needs review,,,"75 High Street, DA11 0BH",Independent chartered accountants. Website modernization opportunity.,UK Small Business Directory
+72,SF Locksmith Rotherham,Services,United Kingdom,"Rotherham, South Yorkshire",,No website detected,,,"Moorgate Crofts, South Grove, S60 2DH",Locksmith services. Professional website opportunity.,UK Small Business Directory
+73,Vega 360 Virtual Tours,Photography/Tech,United Kingdom,"Dundee, Scotland",vega360.tours,Has website - needs review,,,"15-16 Springfield, DD1 4JE",3D and 360 virtual tours. Website enhancement opportunity.,UK Small Business Directory
+74,Practical Hands,Services,United Kingdom,"Ipswich, Suffolk",practicalhands.co,Has website - needs review,,,"24 Hardwick Close, IP4 5XB",Property maintenance company. Website modernization.,UK Small Business Directory
+75,The Never Paint Again Co.,Construction,United Kingdom,"Plymouth, Devon",,No website detected,,,"10 Drake mill business park, Estover, PL6 7PS",Exterior wall coatings. Professional website needed.,UK Small Business Directory
+76,Brook Hi Vis,Retail,United Kingdom,Leicester,,No website detected,,,"Unit 11 Queniborough Industrial Estate, LE7 3FP",High-visibility safety clothing retailer. E-commerce opportunity.,UK Small Business Directory
+77,EduDent Academy,Education,United Kingdom,City of London,,No website detected,,,EC2V 7HH,Perio Institute offering dental courses. Course booking website needed.,UK Small Business Directory
+78,WTS Bristol Bus Hire,Transport,United Kingdom,Bristol,,No website detected,,,"Unit 5 transport yard, Bristol BS1",Bus and minibus hire. Booking website opportunity.,UK Small Business Directory
+79,Drain Unblocking Leeds,Services,United Kingdom,Leeds,,No website detected,,,,Drain services. Service website needed.,UK Small Business Directory
+80,Smart Fencing,Construction,United Kingdom,"Reading, Berkshire",,No website detected,,,,Fencing services. Professional website opportunity.,UK Small Business Directory
+81,Trauma Cleanup Services UK,Cleaning Services,United Kingdom,Birmingham,,No website detected,,,,Specialist cleaning services. Professional website needed.,UK Small Business Directory
+82,Radiance Personified,Beauty,United Kingdom,"Crewe, Cheshire",,No website detected,,,,Beauty services. Booking website opportunity.,UK Small Business Directory
+83,Drainage and Plumbing North West,Services,United Kingdom,"Blackburn, Lancashire",,No website detected,,,,Plumbing and drainage services. Professional website needed.,UK Small Business Directory
+84,Monitor Recycling,Services,United Kingdom,London,,No website detected,,,,IT recycling services. Professional website needed.,UK Small Business Directory
+85,Sailwayz Limited,Transport/Leisure,United Kingdom,London,,No website detected,,,,Sailing/transport services. Booking website opportunity.,UK Small Business Directory
+86,Mint Handyman,Services,United Kingdom,Brighton and Hove,,No website detected,,,,24/7 emergency handyman and plumbing services. Website needed.,UK Small Business Directory
+87,Warm Front Ltd,Energy,United Kingdom,Hyde,,No website detected,,,,Solar panel installation. Professional website opportunity.,UK Small Business Directory
+88,Complete Drain Solutions,Services,United Kingdom,Haverhill,,No website detected,,,,Drainage services. Service website needed.,UK Small Business Directory
+89,Complete Plumbing and Heating Solutions Limited,Services,United Kingdom,Haverhill,,No website detected,,,,Plumbing contractor. Professional website needed.,UK Small Business Directory
+90,Glass Partitions Manchester,Construction,United Kingdom,Manchester,,No website detected,,,,Glass office partitions. Portfolio website opportunity.,UK Small Business Directory
+91,Cleardata UK Ltd,Services,United Kingdom,Blyth,,No website detected,,,,Document scanning services. Professional website needed.,UK Small Business Directory
+92,Solar Air UK Ltd,Energy,United Kingdom,Whitstable,,No website detected,,,,Solar panel services. Website opportunity.,UK Small Business Directory
+93,Advanced Assembly Solutions Ltd,Manufacturing,United Kingdom,Poole,,No website detected,,,,Electronic manufacturing. Professional website needed.,UK Small Business Directory
+94,GLSR Solutions Ltd,Energy,United Kingdom,Newark,,No website detected,,,,Energy efficiency solutions. Website opportunity.,UK Small Business Directory
+95,Mister Mow,Landscaping,United Kingdom,Bedford,,No website detected,,,,Gardening and grounds maintenance. Booking website needed.,UK Small Business Directory
+96,Master Movers,Transport,United Kingdom,London,,No website detected,,,,London removals company. Booking website opportunity.,UK Small Business Directory
+97,24hrlocksmiths,Services,United Kingdom,London,,No website detected,,,,24 hour locksmith services. Service website needed.,UK Small Business Directory
+98,Elestyle Bathrooms,Construction,United Kingdom,London,,No website detected,,,,Bathroom design and installation. Portfolio website opportunity.,UK Small Business Directory
+99,Barrwood Logistical Services Ltd,Logistics,United Kingdom,Manchester,,No website detected,,,,Logistics services. Professional website needed.,UK Small Business Directory
+100,ALL IN A BOX,Food Services,United Kingdom,London,,No website detected,,,,"Curated meal boxes, event catering, corporate catering. E-commerce website needed.",UK Small Business Directory
